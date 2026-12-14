@@ -35,16 +35,6 @@
         "flashSize": "16M",
         "psram": "opi"
       }
-    },
-    "ESP32-S3-N16DevKit_arduinoEsp32S3": {
-      "name": "MakerEdu ESP32-S3 Plus",
-      "iconURL": "icons/boards/ESP32-S3-N16DevKit.png",
-      "connectionIconURL": "icons/boards/ESP32-S3-N16DevKit_conn.png",
-      "connectionSmallIconURL": "icons/boards/ESP32-S3-N16DevKit_small.png",
-      "esp32S3Options": {
-        "flashSize": "16M",
-        "psram": "disabled"
-      }
     }
   },
   "boards": [
@@ -67,6 +57,24 @@
           "notes": "Ban phat hanh dau tien"
         }
       ]
+    },
+    {
+      "id": "ESP32-S3-N16DevKit",
+      "name": "ESP32-S3-N16 DevKit",
+      "baseBoard": "arduinoEsp32S3",
+      "version": "1.0.0",
+      "manufactor": "MakerEdu",
+      "description": "ESP32-S3 N16 DevKit (16MB Flash, No PSRAM)",
+      "defaultBaudRate": "115200",
+      "programMode": ["upload"],
+      "iconURL": "icons/boards/ESP32-S3-N16DevKit.png",
+      "connectionIconURL": "icons/boards/ESP32-S3-N16DevKit_conn.png",
+      "connectionSmallIconURL": "icons/boards/ESP32-S3-N16DevKit_small.png",
+      "esp32S3Options": {
+        "flashSize": "16M",
+        "psram": "disabled"
+      },
+      "defaultInstalled": true
     }
   ]
 }
