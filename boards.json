@@ -81,7 +81,7 @@
       "id": "ESP32-S3-N16R8-Devkit",
       "name": "ESP32-S3-N16R8-Devkit",
       "baseBoard": "arduinoEsp32S3",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manufactor": "MakerEdu.vn",
       "description": "Custom board based on ESP32-S3 (Espressif).",
       "iconURL": "icons/boards/ESP32-S3-N16DevKit.png",
@@ -89,6 +89,11 @@
       "buyUrl": "https://hshop.vn/mach-phat-trien-mke-k01-esp32-s3-dev-kit",
       "defaultInstalled": true,
       "versions": [
+        {
+          "version": "1.0.1",
+          "downloadUrl": "board/ESP32-S3-N16R8-Devkit_arduinoEsp32S3.zip",
+          "notes": "Ban phat hanh dau tien"
+        },
         {
           "version": "1.0.0",
           "downloadUrl": "board/ESP32-S3-N16R8-Devkit_arduinoEsp32S3.zip",
