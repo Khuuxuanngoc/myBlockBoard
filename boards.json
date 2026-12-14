@@ -51,6 +51,7 @@
       "connectionIconURL": "icons/boards/mkeEsp8266_conn.svg",
       "connectionSmallIconURL": "icons/boards/mkeEsp8266_small.svg",
       "defaultInstalled": false,
+      "buyUrl": "https://hshop.vn/cam-bien-sieu-am-mke-s01-ultrasonic-distance-sensor",
       "versions": [
         {
           "version": "1.0.0",
