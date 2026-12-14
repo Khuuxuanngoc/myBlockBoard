@@ -1,0 +1,72 @@
+{
+  "name": "MKEBlock Boards Registry",
+  "settings": {
+    "hideDefaultBoards": true,
+    "visibleDefaultBoards": [],
+    "allowUserCustomBoards": true,
+    "allowedUserBaseBoards": [
+      "arduinoUno",
+      "arduinoUnoR4Minima",
+      "arduinoUnoR4Wifi",
+      "arduinoEsp8266NodeMCU",
+      "arduinoEsp32S3",
+      "arduinoRaspberryPiPico",
+      "arduinoRaspberryPiPicoW",
+      "microbit",
+      "microbitV2"
+    ]
+  },
+  "overrides": {
+    "makerEduUnoPlus_arduinoUno": {
+      "name": "MakerEdu Uno Plus",
+      "description": "MakerEdu Uno Plus (ATmega328P) - MKEBlock",
+      "defaultBaudRate": "9600",
+      "iconURL": "icons/boards/makerEduUnoPlus.png",
+      "connectionIconURL": "icons/boards/makerEduUnoPlus_conn.png",
+      "connectionSmallIconURL": "icons/boards/makerEduUnoPlus_small.png",
+      "deviceExtensions": ["mkl_vn"]
+    },
+    "makerEduEsp32S3Plus_arduinoEsp32S3": {
+      "name": "MakerEdu ESP32-S3 Plus",
+      "iconURL": "icons/boards/makerEduEsp32S3Plus.png",
+      "connectionIconURL": "icons/boards/makerEduEsp32S3Plus_conn.png",
+      "connectionSmallIconURL": "icons/boards/makerEduEsp32S3Plus_small.png",
+      "esp32S3Options": {
+        "flashSize": "16M",
+        "psram": "opi"
+      }
+    },
+    "ESP32-S3-N16DevKit_arduinoEsp32S3": {
+      "name": "MakerEdu ESP32-S3 Plus",
+      "iconURL": "icons/boards/ESP32-S3-N16DevKit.png",
+      "connectionIconURL": "icons/boards/ESP32-S3-N16DevKit_conn.png",
+      "connectionSmallIconURL": "icons/boards/ESP32-S3-N16DevKit_small.png",
+      "esp32S3Options": {
+        "flashSize": "16M",
+        "psram": "disabled"
+      }
+    }
+  },
+  "boards": [
+    {
+      "id": "mkeEsp8266",
+      "name": "MKE ESP8266 WiFi",
+      "baseBoard": "arduinoEsp8266NodeMCU",
+      "version": "1.0.0",
+      "manufactor": "MakerEdu",
+      "description": "Board MKE ESP8266 WiFi",
+      "defaultBaudRate": "76800",
+      "programMode": ["upload"],
+      "iconURL": "icons/boards/mkeEsp8266.png",
+      "connectionIconURL": "icons/boards/mkeEsp8266_conn.svg",
+      "connectionSmallIconURL": "icons/boards/mkeEsp8266_small.svg",
+      "defaultInstalled": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "notes": "Ban phat hanh dau tien"
+        }
+      ]
+    }
+  ]
+}
