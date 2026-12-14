@@ -68,8 +68,8 @@
       "defaultBaudRate": "115200",
       "programMode": ["upload"],
       "iconURL": "icons/boards/ESP32-S3-N16DevKit.png",
-      "connectionIconURL": "icons/boards/ESP32-S3-N16DevKit_conn.png",
-      "connectionSmallIconURL": "icons/boards/ESP32-S3-N16DevKit_small.png",
+      "connectionIconURL": "",
+      "connectionSmallIconURL": "icons/boards/LogoMakerEduOnly-KXN_242x217.png",
       "esp32S3Options": {
         "flashSize": "16M",
         "psram": "disabled"
